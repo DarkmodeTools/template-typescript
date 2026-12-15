@@ -1,0 +1,25 @@
+{
+  "name": "typescript-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "0BSD",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "eslint": "^9.39.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.0",
+    "@types/node": "^24.0.0"
+  }
+}
